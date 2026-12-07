@@ -1,1 +1,20 @@
-[]
+[
+  {
+    "title": "მშენებლობა — სახლის აშენების ქრონოლოგია",
+    "description": "წყარო: Jerett Films Construction. მესამე მხარის ვიდეო აჩვენებს სახლის მშენებლობის ეტაპებს დროის შეკუმშვით და GeoArt Construction-ის ნამუშევარს არ წარმოადგენს.",
+    "youtubeUrl": "https://www.youtube.com/watch?v=TEARy5Vk4vY",
+    "isDemo": true
+  },
+  {
+    "title": "კონსტრუქცია — რკინაბეტონის სვეტის მოწყობა",
+    "description": "წყარო: Engineeringly. მესამე მხარის მაგალითში ნაჩვენებია არმატურის მოწყობა, ყალიბი და ბეტონირება; ეს არ არის GeoArt Construction-ის შესრულებული სამუშაო.",
+    "youtubeUrl": "https://www.youtube.com/watch?v=9_xB61lWw9I",
+    "isDemo": true
+  },
+  {
+    "title": "არქიტექტურა — თანამედროვე საცხოვრებელი სახლის მიმოხილვა",
+    "description": "წყარო: The Local Project. მესამე მხარის ვიდეო აცნობს მაყურებელს თანამედროვე სახლის ექსტერიერსა და შიდა სივრცეებს და GeoArt Construction-ის პროექტს არ ასახავს.",
+    "youtubeUrl": "https://www.youtube.com/watch?v=N_UHTgGFTX8",
+    "isDemo": true
+  }
+]

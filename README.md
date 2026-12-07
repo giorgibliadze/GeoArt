@@ -56,3 +56,5 @@ Demo photographs are local WebP copies, and structural diagrams include editable
 Add video records to `data/videos.json` with `title`, optional `description`, and `youtubeUrl`. Supported URLs: `youtube.com/watch?v=…`, `youtu.be/…`, and `youtube.com/shorts/…`. Invalid records are skipped. The homepage section and navigation remain visible with an empty array. Covers load before playback; the `youtube-nocookie.com` iframe is created only when the play button is activated. Each card retains an external YouTube fallback link.
 
 Run `python3 scripts/check-video-fixture.py` for temporary URL-format/player UI tests. It restores the original JSON and rebuilds production afterward.
+
+Three third-party demonstration videos are currently retained in `data/videos.json` with `isDemo: true`; each description attributes its source and distinguishes it from GeoArt Construction work. Set `isDemo: false` when updating the title, description and URL to a real company video; the illustration label disappears automatically. `node scripts/check-demo-videos.mjs` checks the actual covers and live playback of every current record without mocks.

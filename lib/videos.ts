@@ -1,6 +1,6 @@
 import videoData from '@/data/videos.json';
 
-export type Video = { title: string; description?: string; youtubeUrl: string; videoId: string };
+export type Video = { isDemo?: boolean; title: string; description?: string; youtubeUrl: string; videoId: string };
 
 export function getYouTubeVideoId(value: unknown): string | null {
   if (typeof value !== 'string' || !value.trim()) return null;
@@ -24,10 +24,11 @@ export function parseVideos(value: unknown): Video[] {
   if (!Array.isArray(value)) return [];
   return value.flatMap(entry => {
     if (!entry || typeof entry !== 'object') return [];
-    const { title, description, youtubeUrl } = entry;
+    const { title, description, youtubeUrl, isDemo } = entry;
     const videoId = getYouTubeVideoId(youtubeUrl);
+    if (isDemo !== undefined && typeof isDemo !== 'boolean') return [];
     if (!videoId || typeof title !== 'string' || !title.trim() || (description !== undefined && typeof description !== 'string')) return [];
-    return [{ title: title.trim(), ...(description?.trim() ? { description: description.trim() } : {}), youtubeUrl: `https://www.youtube.com/watch?v=${videoId}`, videoId }];
+    return [{ ...(isDemo !== undefined ? { isDemo } : {}), title: title.trim(), ...(description?.trim() ? { description: description.trim() } : {}), youtubeUrl: `https://www.youtube.com/watch?v=${videoId}`, videoId }];
   });
 }
 

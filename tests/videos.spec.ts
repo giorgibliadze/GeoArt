@@ -6,6 +6,8 @@ test('validates supported URLs and ignores malformed records', () => {
   for (const url of [`https://www.youtube.com/watch?v=${id}&t=10`, `https://youtu.be/${id}?si=test`, `https://www.youtube.com/shorts/${id}`, `youtu.be/${id}`]) expect(getYouTubeVideoId(url)).toBe(id);
   for (const url of [null, '', 'https://youtube.com.evil.test/watch?v='+id, 'https://youtu.be/'+id+'/extra', 'https://youtube.com/watch?v=bad', 'javascript:alert(1)', 'https://user:pass@youtube.com/watch?v='+id, 'https://youtube.com:8080/watch?v='+id, 'https://example.com/'+id]) expect(getYouTubeVideoId(url)).toBeNull();
   expect(parseVideos(null)).toEqual([]);
+  for (const isDemo of [true,false]) expect(parseVideos([{title:'ტესტი',youtubeUrl:`https://youtu.be/${id}`,isDemo}])[0].isDemo).toBe(isDemo);
+  expect(parseVideos([{title:'ტესტი',youtubeUrl:`https://youtu.be/${id}`,isDemo:'true'}])).toEqual([]);
   expect(parseVideos([null, {}, {title:'',youtubeUrl:`https://youtu.be/${id}`}, {title:'ტესტი',description:42,youtubeUrl:`https://youtu.be/${id}`}])).toEqual([]);
   expect(parseVideos([{ title:' ტესტი ', description:' ', youtubeUrl:`https://youtu.be/${id}` }])).toEqual([{title:'ტესტი',youtubeUrl:`https://www.youtube.com/watch?v=${id}`,videoId:id}]);
 });
@@ -42,6 +44,8 @@ test('cover, keyboard activation, deferred no-cookie player and responsive grid'
   for (const [index,video] of videos.entries()) {
     const card = section.locator('.video-card').nth(index);
     await expect(card.getByRole('heading')).toHaveText(video.title);
+    if (video.isDemo) await expect(card.locator('.video-demo')).toHaveText('საილუსტრაციო ვიდეო');
+    else await expect(card.locator('.video-demo')).toHaveCount(0);
     if (video.description) await expect(card.locator('.video-copy p')).toHaveText(video.description);
     else await expect(card.locator('.video-copy p')).toHaveCount(0);
     await expect(card.locator('img')).toHaveAttribute('alt', `${video.title} — ვიდეოს ქავერი`);

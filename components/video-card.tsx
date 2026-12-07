@@ -14,6 +14,6 @@ export function VideoCard({ video }: { video: Video }) {
         <span className="video-play-icon"><Play size={25} fill="currentColor" aria-hidden="true"/></span>
       </button>}
     </div>
-    <div className="video-copy"><h3>{video.title}</h3>{video.description && <p>{video.description}</p>}<a href={video.youtubeUrl} target="_blank" rel="noopener noreferrer" className="video-external">YouTube-ზე ნახვა <ArrowUpRight size={16}/></a></div>
+    <div className="video-copy">{video.isDemo && <span className="video-demo">საილუსტრაციო ვიდეო</span>}<h3>{video.title}</h3>{video.description && <p>{video.description}</p>}<a href={video.youtubeUrl} target="_blank" rel="noopener noreferrer" className="video-external">YouTube-ზე ნახვა <ArrowUpRight size={16}/></a></div>
   </article>;
 }
