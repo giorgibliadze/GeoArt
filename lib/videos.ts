@@ -1,3 +1,4 @@
+import {type Locale} from './i18n';
 import videoData from '@/data/videos.json';
 
 export type Video = { isDemo?: boolean; title: string; description?: string; youtubeUrl: string; videoId: string };
@@ -20,11 +21,12 @@ export function getYouTubeVideoId(value: unknown): string | null {
   } catch { return null; }
 }
 
-export function parseVideos(value: unknown): Video[] {
+export function parseVideos(value: unknown, locale: Locale = 'ka'): Video[] {
   if (!Array.isArray(value)) return [];
   return value.flatMap(entry => {
     if (!entry || typeof entry !== 'object') return [];
-    const { title, description, youtubeUrl, isDemo } = entry;
+    const { youtubeUrl, isDemo } = entry;
+    const {title, description} = entry.translations?.[locale] ?? entry;
     const videoId = getYouTubeVideoId(youtubeUrl);
     if (isDemo !== undefined && typeof isDemo !== 'boolean') return [];
     if (!videoId || typeof title !== 'string' || !title.trim() || (description !== undefined && typeof description !== 'string')) return [];
@@ -32,4 +34,5 @@ export function parseVideos(value: unknown): Video[] {
   });
 }
 
-export const videos = parseVideos(videoData);
+export function getVideos(locale:Locale='ka'){return parseVideos(videoData,locale);}
+export const videos = getVideos();

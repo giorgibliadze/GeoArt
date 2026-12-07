@@ -1,4 +1,4 @@
-export const siteUrl = new URL(process.env.SITE_URL || 'http://localhost:3000');
+export const siteUrl = new URL('https://www.geoartconstruction.ge');
 export const facebook = 'https://www.facebook.com/GeoArtConstruction';
 export const contacts = [
   { label: '555 90 13 65', href: 'tel:+995555901365', caption: 'დაგვირეკეთ' },

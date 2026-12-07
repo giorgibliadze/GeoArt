@@ -1,0 +1,29 @@
+import {test,expect} from '@playwright/test';
+import {locales,localePath,getDictionary} from '../lib/i18n';
+import {getGalleryProjects} from '../lib/projects';
+import {getVideos} from '../lib/videos';
+for(const locale of locales){const d=getDictionary(locale);
+ test(`${locale}: main and service routes, metadata and responsive layout`,async({page})=>{
+  const titles=new Set<string>();
+  for(const path of ['/',...d.services.map(s=>`/${s.slug}`)]){
+   await page.goto(localePath(path,locale));await expect(page.locator('html')).toHaveAttribute('lang',locale);await expect(page.locator('h1')).toHaveCount(1);await expect(page.locator('h1')).toHaveText(path==='/'?d.homePage.h1:d.services.find(s=>'/'+s.slug===path)!.heading);
+   titles.add(await page.title());await expect(page.locator('link[rel=canonical]')).toHaveAttribute('href','https://www.geoartconstruction.ge'+localePath(path,locale));
+   for(const l of [...locales,'x-default'] as const)await expect(page.locator(`link[hreflang="${l}"]`)).toHaveAttribute('href','https://www.geoartconstruction.ge'+localePath(path,l==='x-default'?'ka':l));
+   for(const href of ['tel:+995555901365','mailto:info@geoartconstruction.ge','https://www.facebook.com/GeoArtConstruction'])await expect(page.locator(`footer a[href="${href}"]`)).toBeVisible();
+   expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
+  }expect(titles.size).toBe(5);
+  for(const width of [320,390,768,1024,1280,1440]){await page.setViewportSize({width,height:950});await page.goto(localePath('/',locale));expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);const nav=page.locator('.navigation');if(await page.locator('.menu-toggle').isVisible())await page.locator('.menu-toggle').click();const boxes=await nav.locator('a').evaluateAll(links=>links.map(l=>({left:l.getBoundingClientRect().left,right:l.getBoundingClientRect().right})));expect(boxes.every(b=>b.left>=0&&b.right<=width)).toBe(true);}
+ });
+ test(`${locale}: galleries, project pages, video UI and same-page language switching`,async({page,request})=>{
+  await page.goto(localePath('/',locale));for(const s of d.services){await page.getByRole('button',{name:s.title,exact:true}).click();await expect(page.locator('.gallery-card')).toHaveCount(2);}await page.getByRole('button',{name:d.all,exact:true}).click();await expect(page.locator('.gallery-card')).toHaveCount(8);
+  for(const project of getGalleryProjects(locale)){const response=await request.get(project.href);expect(response.status()).toBe(200);const html=await response.text();expect(html).toContain(project.title);expect(html).toContain('noindex');}
+  await expect(page.locator('.video-demo')).toHaveText(Array(3).fill(d.demoVideo));await expect(page.locator('.video-copy h3')).toHaveText(getVideos(locale).map(v=>v.title));
+  await page.route('https://www.youtube-nocookie.com/embed/**',route=>route.fulfill({contentType:'text/html',body:'<html><body>Player</body></html>'}));await expect(page.locator('#videos iframe')).toHaveCount(0);await page.locator('.video-play').first().focus();await page.keyboard.press('Enter');await expect(page.locator('#videos iframe')).toHaveAttribute('src',/youtube-nocookie.com/);
+  for(const path of ['/construction','/projects/construction/two-storey-house']){await page.goto(localePath(path,locale)+'?ref=test#main');if(await page.locator('.menu-toggle').isVisible())await page.locator('.menu-toggle').click();await page.locator('.language-switch a').filter({hasText:'EN'}).press('Enter');await expect(page).toHaveURL(localePath(path,'en')+'?ref=test#main');await expect(page.locator('html')).toHaveAttribute('lang','en');}
+  const project=getGalleryProjects(locale)[0];await page.goto(project.href);await page.locator('.project-cover').click();await page.keyboard.press('ArrowRight');await expect(page.locator('.gallery-photo-controls [role=status]')).toHaveText('2 / 3');await page.keyboard.press('Escape');await expect(page.locator('.project-cover')).toBeFocused();
+  for(const hash of ['gallery','videos','contact']){await page.goto(localePath('/',locale)+'?ref=section#'+hash);if(await page.locator('.menu-toggle').isVisible())await page.locator('.menu-toggle').click();await page.locator('.language-switch a').filter({hasText:'RU'}).click();await expect(page).toHaveURL('/ru?ref=section#'+hash);}
+  await page.goto(localePath('/architecture',locale));if(await page.locator('.menu-toggle').isVisible())await page.locator('.menu-toggle').click();await page.locator('header nav').getByRole('link',{name:d.contact,exact:true}).click();await expect(page).toHaveURL(localePath('/#contact',locale));await expect(page.locator('#contact')).toBeInViewport();
+ });
+}
+test('sitemap includes all languages and excludes demos; unknown routes return 404',async({request})=>{const xml=await (await request.get('/sitemap.xml')).text();expect(xml.match(/<loc>/g)).toHaveLength(15);expect(xml).not.toContain('/projects/');for(const l of locales)expect(xml).toContain('https://www.geoartconstruction.ge'+localePath('/construction',l));for(const path of ['/en/unknown','/ru/projects/construction/missing','/en/projects/unknown/missing','/de/construction'])expect((await request.get(path)).status()).toBe(404);});
+test('Russian service-card headings wrap at word boundaries on narrow phones',async({page})=>{await page.setViewportSize({width:320,height:950});await page.goto('/ru');const fragments=await page.locator('.service-card h3').evaluateAll(headings=>headings.flatMap(h=>{const node=h.firstChild!;let offset=0;return h.textContent!.split(' ').map(word=>{const range=document.createRange();range.setStart(node,offset);range.setEnd(node,offset+word.length);offset+=word.length+1;return range.getClientRects().length;});}));expect(fragments.every(n=>n===1)).toBe(true);});

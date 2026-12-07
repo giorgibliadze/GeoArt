@@ -33,3 +33,13 @@
 @media(max-width:760px){.videos-grid{grid-template-columns:1fr}.video-copy{padding:20px}}
 
 .video-demo{align-self:flex-start;display:inline-block;border-left:2px solid #ff6b35;background:#f0eeec;color:#484848;padding:6px 10px;font-size:10px;line-height:1.7;margin-bottom:14px}
+
+/* Compact language control; the existing page layout remains unchanged. */
+.language-switch{display:flex;align-items:center;gap:8px;flex-shrink:0;font-size:10px;white-space:nowrap}.language-switch a{padding:7px 2px;line-height:1.5}.language-switch a[aria-current=true]{color:#ff996e;box-shadow:0 1px #ff6b35}
+@media(min-width:901px){.navigation{gap:clamp(10px,1.3vw,25px)}}
+@media(max-width:900px){.language-switch{padding-top:14px;gap:16px}.language-switch a{padding:10px 4px;font-size:12px}}
+html[lang=en] .hero-copy h1,html[lang=ru] .hero-copy h1{overflow-wrap:normal}
+html[lang=en] .service-card h3,html[lang=ru] .service-card h3{overflow-wrap:anywhere}
+html[lang=en] .button,html[lang=ru] .button{white-space:normal}
+@media(max-width:360px){html[lang=ru] .service-card{padding-left:12px;padding-right:12px}html[lang=ru] .service-card h3{font-size:14px;overflow-wrap:normal}}
+.language-switch a{display:inline-flex;justify-content:center;min-width:22px;text-align:center}

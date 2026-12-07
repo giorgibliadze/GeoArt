@@ -1,42 +1,90 @@
 [
   {
     "slug": "residential-documentation",
-    "title": "საცხოვრებელი სახლის საპროექტო დოკუმენტაცია",
-    "shortDescription": "საილუსტრაციო კომპლექტი აჩვენებს ერთსართულიანი, 12 × 9 მ საცხოვრებელი სახლის სართულის გეგმას, წინა ფასადსა და ჭრილს A–A. ნახაზებში შენობის კონტური, სახურავი და ღიობების მდებარეობა ერთმანეთთან შეთანხმებულია; ეს არ არის რეალური საპროექტო დოკუმენტაცია.",
     "coverImage": {
-      "src": "/projects/documentation/residential-documentation/floor-plan.webp",
-      "alt": "ერთსართულიანი, 12 × 9 მ სახლის სართულის გეგმა ოთახების სახელებით, კარ-ფანჯრებითა და ზომებით; სრული ფურცელი წარწერით „საილუსტრაციო ნახაზი“"
+      "src": "/projects/documentation/residential-documentation/floor-plan.webp"
     },
     "images": [
       {
-        "src": "/projects/documentation/residential-documentation/front-elevation.webp",
-        "alt": "იმავე ერთსართულიანი სახლის წინა ფასადი ორფერდა სახურავით, ორი ფანჯრითა და შუაში შესასვლელი კარით; საილუსტრაციო ნახაზი"
+        "src": "/projects/documentation/residential-documentation/front-elevation.webp"
       },
       {
-        "src": "/projects/documentation/residential-documentation/section-aa.webp",
-        "alt": "იმავე 12 × 9 მ სახლის ჭრილი A–A სართულის, ჭერისა და ორფერდა სახურავის სიმაღლეებით; საილუსტრაციო ნახაზი"
+        "src": "/projects/documentation/residential-documentation/section-aa.webp"
       }
     ],
-    "isDemo": true
+    "isDemo": true,
+    "translations": {
+      "ka": {
+        "title": "საცხოვრებელი სახლის საპროექტო დოკუმენტაცია",
+        "shortDescription": "საილუსტრაციო კომპლექტი აჩვენებს ერთსართულიანი, 12 × 9 მ საცხოვრებელი სახლის სართულის გეგმას, წინა ფასადსა და ჭრილს A–A. ნახაზებში შენობის კონტური, სახურავი და ღიობების მდებარეობა ერთმანეთთან შეთანხმებულია; ეს არ არის რეალური საპროექტო დოკუმენტაცია.",
+        "coverImageAlt": "ერთსართულიანი, 12 × 9 მ სახლის სართულის გეგმა ოთახების სახელებით, კარ-ფანჯრებითა და ზომებით; სრული ფურცელი წარწერით „საილუსტრაციო ნახაზი“",
+        "imageAlts": [
+          "იმავე ერთსართულიანი სახლის წინა ფასადი ორფერდა სახურავით, ორი ფანჯრითა და შუაში შესასვლელი კარით; საილუსტრაციო ნახაზი",
+          "იმავე 12 × 9 მ სახლის ჭრილი A–A სართულის, ჭერისა და ორფერდა სახურავის სიმაღლეებით; საილუსტრაციო ნახაზი"
+        ]
+      },
+      "en": {
+        "title": "Residential House Design Documentation",
+        "shortDescription": "This illustrative set presents the floor plan, front elevation and section A–A of a single-storey, 12 × 9 m house. The outline, roof and openings are coordinated across the sheets; these are not real project submission documents.",
+        "coverImageAlt": "Floor plan of a single-storey 12 × 9 m house, with room labels, openings and dimensions; full sheet marked as an illustrative drawing",
+        "imageAlts": [
+          "Front elevation of the same single-storey house, with a gable roof, two windows and a central entrance — illustrative drawing",
+          "Section A–A of the same 12 × 9 m house showing floor, ceiling and gable roof heights — illustrative drawing"
+        ]
+      },
+      "ru": {
+        "title": "Проектная документация жилого дома",
+        "shortDescription": "Иллюстративный комплект показывает план этажа, передний фасад и разрез A–A одноэтажного жилого дома размером 12 × 9 м. Контур, крыша и проёмы согласованы между листами; это не реальная документация для подачи.",
+        "coverImageAlt": "План этажа одноэтажного дома 12 × 9 м с названиями комнат, проёмами и размерами; полный лист с отметкой об иллюстративном характере чертежа",
+        "imageAlts": [
+          "Передний фасад того же одноэтажного дома с двускатной крышей, двумя окнами и входом по центру — иллюстративный чертёж",
+          "Разрез A–A того же дома 12 × 9 м с высотами этажа, потолка и двускатной крыши — иллюстративный чертёж"
+        ]
+      }
+    }
   },
   {
     "slug": "commercial-documentation",
-    "title": "კომერციული სივრცის საპროექტო დოკუმენტაცია",
-    "shortDescription": "საილუსტრაციო კომპლექტი აჩვენებს ერთსართულიანი, 18 × 10 მ კომერციული შენობის სივრცის გეგმას, ქუჩის ფასადსა და პირობით ნაკვეთზე განთავსებას. შესასვლელი, ვიტრინები და შენობის კონტური სამივე ნახაზში ერთსა და იმავე ობიექტს ასახავს.",
     "coverImage": {
-      "src": "/projects/documentation/commercial-documentation/space-plan.webp",
-      "alt": "ერთსართულიანი, 18 × 10 მ კომერციული სივრცის გეგმა სამუშაო ადგილებით, შეხვედრის ოთახითა და ზომების ხაზებით; საილუსტრაციო ნახაზი"
+      "src": "/projects/documentation/commercial-documentation/space-plan.webp"
     },
     "images": [
       {
-        "src": "/projects/documentation/commercial-documentation/street-elevation.webp",
-        "alt": "იმავე კომერციული შენობის ქუჩის ფასადი ორი მინის ვიტრინითა და ცენტრალური ორფრთიანი კარით; საილუსტრაციო ნახაზი"
+        "src": "/projects/documentation/commercial-documentation/street-elevation.webp"
       },
       {
-        "src": "/projects/documentation/commercial-documentation/site-plan.webp",
-        "alt": "იმავე 18 × 10 მ შენობის განთავსება პირობით 30 × 24 მ ნაკვეთზე, ქუჩით, მისასვლელითა და პარკირების ადგილებით; საილუსტრაციო ნახაზი"
+        "src": "/projects/documentation/commercial-documentation/site-plan.webp"
       }
     ],
-    "isDemo": true
+    "isDemo": true,
+    "translations": {
+      "ka": {
+        "title": "კომერციული სივრცის საპროექტო დოკუმენტაცია",
+        "shortDescription": "საილუსტრაციო კომპლექტი აჩვენებს ერთსართულიანი, 18 × 10 მ კომერციული შენობის სივრცის გეგმას, ქუჩის ფასადსა და პირობით ნაკვეთზე განთავსებას. შესასვლელი, ვიტრინები და შენობის კონტური სამივე ნახაზში ერთსა და იმავე ობიექტს ასახავს.",
+        "coverImageAlt": "ერთსართულიანი, 18 × 10 მ კომერციული სივრცის გეგმა სამუშაო ადგილებით, შეხვედრის ოთახითა და ზომების ხაზებით; საილუსტრაციო ნახაზი",
+        "imageAlts": [
+          "იმავე კომერციული შენობის ქუჩის ფასადი ორი მინის ვიტრინითა და ცენტრალური ორფრთიანი კარით; საილუსტრაციო ნახაზი",
+          "იმავე 18 × 10 მ შენობის განთავსება პირობით 30 × 24 მ ნაკვეთზე, ქუჩით, მისასვლელითა და პარკირების ადგილებით; საილუსტრაციო ნახაზი"
+        ]
+      },
+      "en": {
+        "title": "Commercial Space Design Documentation",
+        "shortDescription": "This illustrative set presents a space plan, street elevation and site layout for a single-storey, 18 × 10 m commercial building. The entrance, glazing and footprint refer to the same building across all three drawings.",
+        "coverImageAlt": "Plan of a single-storey 18 × 10 m commercial space, with workstations, a meeting room and dimension lines — illustrative drawing",
+        "imageAlts": [
+          "Street elevation of the same commercial building, with two glazed bays and a central double door — illustrative drawing",
+          "Layout of the same 18 × 10 m building on a fictional 30 × 24 m plot, showing the street, access and parking — illustrative drawing"
+        ]
+      },
+      "ru": {
+        "title": "Проектная документация коммерческого помещения",
+        "shortDescription": "Иллюстративный комплект показывает план пространства, уличный фасад и размещение одноэтажного коммерческого здания 18 × 10 м на условном участке. Вход, витрины и контур здания на всех трёх чертежах относятся к одному объекту.",
+        "coverImageAlt": "План одноэтажного коммерческого пространства 18 × 10 м с рабочими местами, переговорной и размерными линиями — иллюстративный чертёж",
+        "imageAlts": [
+          "Уличный фасад того же коммерческого здания с двумя стеклянными витринами и центральной двустворчатой дверью — иллюстративный чертёж",
+          "Размещение того же здания 18 × 10 м на условном участке 30 × 24 м с улицей, подходом и парковкой — иллюстративный чертёж"
+        ]
+      }
+    }
   }
 ]

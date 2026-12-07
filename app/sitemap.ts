@@ -1,5 +1,5 @@
-import type { MetadataRoute } from 'next';
-import { siteUrl } from '@/lib/config';
-import { publishedProjects } from '@/lib/projects';
-import { services } from '@/lib/services';
-export default function sitemap():MetadataRoute.Sitemap{return ['/',...services.map(s=>`/${s.slug}`),...publishedProjects.map(project=>project.href)].map(path=>({url:new URL(path,siteUrl).href,changeFrequency:'monthly',priority:path==='/'?1:0.8}))}
+import type {MetadataRoute} from 'next';
+import {siteUrl} from '@/lib/config';
+import {publishedProjects,serviceSlugs} from '@/lib/projects';
+import {locales,localePath,languageAlternates} from '@/lib/i18n';
+export default function sitemap():MetadataRoute.Sitemap{return ['/',...serviceSlugs.map(s=>`/${s}`),...publishedProjects.map(p=>p.href)].flatMap(path=>locales.map(locale=>({url:new URL(localePath(path,locale),siteUrl).href,alternates:{languages:languageAlternates(path)},changeFrequency:'monthly' as const,priority:path==='/'?1:0.8})));}

@@ -1,42 +1,90 @@
 [
   {
     "slug": "concrete-frame",
-    "title": "რკინაბეტონის კარკასის პროექტი",
-    "shortDescription": "ფოტო და ორი საილუსტრაციო სქემა აჩვენებს კარკასის, სვეტებისა და გადახურვების ურთიერთკავშირს. ნახაზები დემონსტრაციისთვისაა შექმნილი და სამუშაო კონსტრუქციულ პროექტს არ წარმოადგენს.",
     "coverImage": {
-      "src": "/projects/structural-design/concrete-frame/cover.webp",
-      "alt": "დაუსრულებელი ბეტონის კარკასი სვეტებითა და სართულშუა ფილებით — საილუსტრაციო ვიზუალი"
+      "src": "/projects/structural-design/concrete-frame/cover.webp"
     },
     "images": [
       {
-        "src": "/projects/structural-design/concrete-frame/detail-1.webp",
-        "alt": "სვეტებისა და გადახურვების სივრცითი საილუსტრაციო სქემა — საილუსტრაციო ვიზუალი"
+        "src": "/projects/structural-design/concrete-frame/detail-1.webp"
       },
       {
-        "src": "/projects/structural-design/concrete-frame/detail-2.webp",
-        "alt": "ბეტონის ელემენტის კვეთისა და არმატურის განლაგების საილუსტრაციო ნახაზი — საილუსტრაციო ვიზუალი"
+        "src": "/projects/structural-design/concrete-frame/detail-2.webp"
       }
     ],
-    "isDemo": true
+    "isDemo": true,
+    "translations": {
+      "ka": {
+        "title": "რკინაბეტონის კარკასის პროექტი",
+        "shortDescription": "ფოტო და ორი საილუსტრაციო სქემა აჩვენებს კარკასის, სვეტებისა და გადახურვების ურთიერთკავშირს. ნახაზები დემონსტრაციისთვისაა შექმნილი და სამუშაო კონსტრუქციულ პროექტს არ წარმოადგენს.",
+        "coverImageAlt": "დაუსრულებელი ბეტონის კარკასი სვეტებითა და სართულშუა ფილებით — საილუსტრაციო ვიზუალი",
+        "imageAlts": [
+          "სვეტებისა და გადახურვების სივრცითი საილუსტრაციო სქემა — საილუსტრაციო ვიზუალი",
+          "ბეტონის ელემენტის კვეთისა და არმატურის განლაგების საილუსტრაციო ნახაზი — საილუსტრაციო ვიზუალი"
+        ]
+      },
+      "en": {
+        "title": "Reinforced Concrete Frame Design",
+        "shortDescription": "A photograph and two illustrative diagrams show how the frame, columns and floor slabs relate to one another. The drawings are for demonstration and are not a working structural design.",
+        "coverImageAlt": "Unfinished concrete frame with columns and floor slabs — illustrative image",
+        "imageAlts": [
+          "Illustrative three-dimensional diagram of columns and floor slabs",
+          "Illustrative concrete section showing reinforcement positions"
+        ]
+      },
+      "ru": {
+        "title": "Проект железобетонного каркаса",
+        "shortDescription": "Фотография и две иллюстративные схемы показывают взаимосвязь каркаса, колонн и перекрытий. Чертежи созданы для демонстрации и не являются рабочим конструктивным проектом.",
+        "coverImageAlt": "Незавершённый бетонный каркас с колоннами и перекрытиями — иллюстративное изображение",
+        "imageAlts": [
+          "Иллюстративная пространственная схема колонн и перекрытий",
+          "Иллюстративный разрез бетонного элемента с расположением арматуры"
+        ]
+      }
+    }
   },
   {
     "slug": "steel-structure",
-    "title": "ლითონის მზიდი კონსტრუქცია",
-    "shortDescription": "მაგალითი აჩვენებს ლითონის კარკასს და ელემენტების შეერთების საილუსტრაციო სქემას. ფოტოები და ნახაზი მხოლოდ თემის გასაცნობად გამოიყენება და GeoArt Construction-ის შესრულებულ პროექტს არ ასახავს.",
     "coverImage": {
-      "src": "/projects/structural-design/steel-structure/cover.webp",
-      "alt": "ლითონის კარკასი გადაკვეთილი სვეტებითა და კოჭებით — საილუსტრაციო ვიზუალი"
+      "src": "/projects/structural-design/steel-structure/cover.webp"
     },
     "images": [
       {
-        "src": "/projects/structural-design/steel-structure/detail-1.webp",
-        "alt": "ლითონის ელემენტების ბადე ღრუბლიანი ცის ფონზე — საილუსტრაციო ვიზუალი"
+        "src": "/projects/structural-design/steel-structure/detail-1.webp"
       },
       {
-        "src": "/projects/structural-design/steel-structure/detail-2.webp",
-        "alt": "ლითონის კოჭისა და სვეტის ჭანჭიკიანი შეერთების საილუსტრაციო სქემა — საილუსტრაციო ვიზუალი"
+        "src": "/projects/structural-design/steel-structure/detail-2.webp"
       }
     ],
-    "isDemo": true
+    "isDemo": true,
+    "translations": {
+      "ka": {
+        "title": "ლითონის მზიდი კონსტრუქცია",
+        "shortDescription": "მაგალითი აჩვენებს ლითონის კარკასს და ელემენტების შეერთების საილუსტრაციო სქემას. ფოტოები და ნახაზი მხოლოდ თემის გასაცნობად გამოიყენება და GeoArt Construction-ის შესრულებულ პროექტს არ ასახავს.",
+        "coverImageAlt": "ლითონის კარკასი გადაკვეთილი სვეტებითა და კოჭებით — საილუსტრაციო ვიზუალი",
+        "imageAlts": [
+          "ლითონის ელემენტების ბადე ღრუბლიანი ცის ფონზე — საილუსტრაციო ვიზუალი",
+          "ლითონის კოჭისა და სვეტის ჭანჭიკიანი შეერთების საილუსტრაციო სქემა — საილუსტრაციო ვიზუალი"
+        ]
+      },
+      "en": {
+        "title": "Steel Load-Bearing Structure",
+        "shortDescription": "This example shows a steel frame and an illustrative connection detail. The photographs and drawing introduce the subject and do not represent a completed GeoArt Construction project.",
+        "coverImageAlt": "Steel frame with intersecting columns and beams — illustrative image",
+        "imageAlts": [
+          "A grid of steel members against a cloudy sky — illustrative image",
+          "Illustrative bolted connection between a steel beam and column"
+        ]
+      },
+      "ru": {
+        "title": "Стальная несущая конструкция",
+        "shortDescription": "Пример показывает стальной каркас и иллюстративную схему соединения элементов. Фотографии и чертёж предназначены для знакомства с темой и не являются выполненным проектом GeoArt Construction.",
+        "coverImageAlt": "Стальной каркас с пересекающимися колоннами и балками — иллюстративное изображение",
+        "imageAlts": [
+          "Сетка стальных элементов на фоне облачного неба — иллюстративное изображение",
+          "Иллюстративная схема болтового соединения стальной балки и колонны"
+        ]
+      }
+    }
   }
 ]

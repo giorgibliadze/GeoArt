@@ -11,7 +11,7 @@ try {
   browser=await chromium.launch();
   const page=await browser.newPage({viewport:{width:390,height:844}});
   for(const [index,record] of records.entries()){
-    const result={title:record.title,url:record.youtubeUrl,cover:false,playing:false,detail:''};
+    const result={title:record.translations?.ka.title ?? record.title,url:record.youtubeUrl,cover:false,playing:false,detail:''};
     try{
       await page.goto('http://localhost:3112/');
       const card=page.locator('#videos .video-card').nth(index);

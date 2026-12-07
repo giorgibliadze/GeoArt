@@ -2,66 +2,34 @@ import construction from '@/data/projects/construction.json';
 import structuralDesign from '@/data/projects/structural-design.json';
 import architecture from '@/data/projects/architecture.json';
 import documentation from '@/data/projects/documentation.json';
-
-export const serviceSlugs = ['construction', 'structural-design', 'architecture', 'documentation'] as const;
-export type ServiceSlug = typeof serviceSlugs[number];
-export const categoryNames: Record<ServiceSlug, string> = {
-  construction: 'მშენებლობა', 'structural-design': 'კონსტრუქცია', architecture: 'არქიტექტურა', documentation: 'პროექტის შეთანხმება',
-};
-export const projectCategories = serviceSlugs.map(service => categoryNames[service]);
-export type ProjectCategory = string;
-export type ProjectImage = { src: string; alt: string };
-export type Project = {
-  isDemo?: boolean;
-  slug: string;
-  title: string;
-  shortDescription: string;
-  coverImage: ProjectImage;
-  images: ProjectImage[];
-};
-export type GalleryProject = Project & { service: ServiceSlug; categories: string[]; href: string };
-
-export function isServiceSlug(value: string): value is ServiceSlug {
-  return serviceSlugs.some(service => service === value);
+import {getDictionary, localePath, locales, type Locale} from './i18n';
+export const serviceSlugs=['construction','structural-design','architecture','documentation'] as const;
+export type ServiceSlug=typeof serviceSlugs[number];
+export type ProjectImage={src:string;alt:string};
+export type Project={slug:string;title:string;shortDescription:string;isDemo?:boolean;coverImage:ProjectImage;images:ProjectImage[]};
+export type GalleryProject=Project & {service:ServiceSlug;categories:string[];href:string};
+export type ProjectCategory=string;
+type Translation={title:string;shortDescription:string;coverImageAlt:string;imageAlts:string[]};
+type RecordData={slug:string;isDemo?:boolean;coverImage:{src:string};images:{src:string}[];translations:Record<Locale,Translation>};
+const sources:Record<ServiceSlug,RecordData[]>={construction,'structural-design':structuralDesign,architecture,documentation};
+for(const service of serviceSlugs){
+ const seen=new Set<string>();
+ for(const p of sources[service]){
+  if(!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(p.slug)||seen.has(p.slug))throw new Error(`Invalid project slug: ${service}/${p.slug}`);
+  seen.add(p.slug);
+  for(const image of [p.coverImage,...p.images])if(!image.src.startsWith(`/projects/${service}/${p.slug}/`)||image.src.includes('..'))throw new Error(`Invalid project image: ${image.src}`);
+  for(const locale of locales){const t=p.translations[locale];if(!t?.title.trim()||!t.shortDescription.trim()||!t.coverImageAlt.trim()||t.imageAlts.length!==p.images.length||t.imageAlts.some(alt=>!alt.trim()))throw new Error(`Incomplete ${locale} content: ${service}/${p.slug}`);}
+ }
 }
-
-function readProjects(service: ServiceSlug, value: unknown): Project[] {
-  if (!Array.isArray(value)) throw new Error(`Expected project array for ${service}`);
-  const slugs = new Set<string>();
-  return value.map((item: Project) => {
-    if (!item || typeof item.slug !== 'string' || !/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(item.slug) || slugs.has(item.slug)) {
-      throw new Error(`Invalid or duplicate project slug in ${service}`);
-    }
-    slugs.add(item.slug);
-    if (item.isDemo !== undefined && typeof item.isDemo !== 'boolean') throw new Error(`Invalid isDemo flag: ${service}/${item.slug}`);
-    if (typeof item.title !== 'string' || !item.title.trim() || typeof item.shortDescription !== 'string' || !item.shortDescription.trim() || !Array.isArray(item.images)) {
-      throw new Error(`Missing project content: ${service}/${item.slug}`);
-    }
-    for (const image of [item.coverImage, ...item.images]) {
-      const prefix = `/projects/${service}/${item.slug}/`;
-      if (!image || typeof image.src !== 'string' || !image.src.startsWith(prefix) || image.src.includes('..') || typeof image.alt !== 'string' || !image.alt.trim()) {
-        throw new Error(`Invalid project image: ${service}/${item.slug}`);
-      }
-    }
-    return item;
-  });
+export function isServiceSlug(value:string):value is ServiceSlug{return serviceSlugs.some(s=>s===value);}
+export function getServiceProjects(service:string,locale:Locale='ka'):Project[]{
+ if(!isServiceSlug(service))return [];
+ return sources[service].map(item=>{const t=item.translations[locale];return {slug:item.slug,isDemo:item.isDemo,title:t.title,shortDescription:t.shortDescription,coverImage:{src:item.coverImage.src,alt:t.coverImageAlt},images:item.images.map((image,i)=>({src:image.src,alt:t.imageAlts[i]}))};});
 }
-
-const projectsByService: Record<ServiceSlug, Project[]> = {
-  construction: readProjects('construction', construction),
-  'structural-design': readProjects('structural-design', structuralDesign),
-  architecture: readProjects('architecture', architecture),
-  documentation: readProjects('documentation', documentation),
-};
-export function getServiceProjects(service: string): Project[] {
-  return isServiceSlug(service) ? projectsByService[service] : [];
-}
-export function getProject(service: string, slug: string): Project | undefined {
-  return getServiceProjects(service).find(project => project.slug === slug);
-}
-export const galleryProjects: GalleryProject[] = serviceSlugs.flatMap(service => projectsByService[service].map(project => ({
-  ...project, service, categories: [categoryNames[service]], href: `/projects/${service}/${project.slug}`,
-})));
-export const hasGallery = galleryProjects.length > 0;
-
-export const publishedProjects = galleryProjects.filter(project => !project.isDemo);
+export function getProject(service:string,slug:string,locale:Locale='ka'){return getServiceProjects(service,locale).find(p=>p.slug===slug);}
+export function getGalleryProjects(locale:Locale='ka'):GalleryProject[]{return serviceSlugs.flatMap(service=>getServiceProjects(service,locale).map(project=>({...project,service,categories:[getDictionary(locale).services.find(s=>s.slug===service)!.title],href:localePath(`/projects/${service}/${project.slug}`,locale)})));}
+export const categoryNames=Object.fromEntries(getDictionary().services.map(s=>[s.slug,s.title])) as Record<ServiceSlug,string>;
+export const projectCategories=serviceSlugs.map(s=>categoryNames[s]);
+export const galleryProjects=getGalleryProjects();
+export const hasGallery=galleryProjects.length>0;
+export const publishedProjects=galleryProjects.filter(p=>!p.isDemo);

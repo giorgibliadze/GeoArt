@@ -1,0 +1,213 @@
+{
+  "home": "Home",
+  "gallery": "Gallery",
+  "videos": "Videos",
+  "contact": "Contact",
+  "servicesLabel": "Services",
+  "navLabel": "Main navigation",
+  "language": "Language",
+  "openMenu": "Open menu",
+  "closeMenu": "Close menu",
+  "skip": "Skip to main content",
+  "discuss": "Discuss your project",
+  "call": "Call us",
+  "email": "Email us",
+  "follow": "Follow us",
+  "galleryTitle": "Project Gallery",
+  "ourWork": "Our work",
+  "all": "All",
+  "categories": "Project categories",
+  "projectCount": "Showing {count} projects",
+  "emptyProjects": "No projects have been published yet.",
+  "emptyCategory": "No projects have been published in this category yet.",
+  "completedProjects": "Completed Projects",
+  "demoProject": "Illustrative project",
+  "projectPhotos": "Project photos",
+  "enlarge": "Enlarge",
+  "closePhotos": "Close photos",
+  "previousPhoto": "Previous photo",
+  "nextPhoto": "Next photo",
+  "originalPhoto": "View full size",
+  "back": "Back",
+  "videoMaterial": "Video collection",
+  "emptyVideos": "Videos will be added soon",
+  "play": "Play",
+  "videoCover": "video cover",
+  "watchYoutube": "Watch on YouTube",
+  "demoVideo": "Illustrative video",
+  "directions": "Our services",
+  "approach": "Our approach",
+  "nextStep": "Next step",
+  "otherServices": "Related services",
+  "illustration": "Architectural illustration",
+  "notFoundTitle": "Page not found",
+  "notFoundText": "Check the address or return to the homepage.",
+  "homePage": {
+    "h1": "Construction Services",
+    "seoTitle": "Construction Company",
+    "description": "GeoArt Construction plans and delivers construction works. Explore our architectural design, structural design and project approval support services.",
+    "servicesEyebrow": "01 / Our services",
+    "shorts": [
+      "We define the scope, plan the stages and carry out construction in accordance with the agreed design.",
+      "We plan the building’s load-bearing system and prepare structural drawings.",
+      "We develop the building concept, spatial layout and façades.",
+      "We prepare project documentation and help with submission and responses to review comments."
+    ],
+    "more": "Learn more",
+    "approachEyebrow": "02 / Our approach",
+    "approachIntro": "Share your existing plans and information about the site. For spatial planning, explore",
+    "approachLinks": [
+      "architectural design",
+      "documentation preparation and submission",
+      "construction planning"
+    ],
+    "approachConnectors": [
+      "; for submitting your project, explore ",
+      "; and for starting the works, explore "
+    ],
+    "approachSteps": [
+      "Clarify your requirements",
+      "Review the existing design and documents",
+      "Plan the next steps"
+    ],
+    "approachAlt": "Geometric glass façades viewed from below — architectural illustration",
+    "heroEyebrow": "Construction Company",
+    "heroIntro": "GeoArt Construction plans and carries out construction works. If your project is still in preparation, we can also help with architectural and structural design, as well as preparing and submitting the documents needed for project approval.",
+    "heroSecondary": "Explore construction services",
+    "heroAlt": "A contemporary house and green garden — illustrative photograph",
+    "heroLabel": "Every space starts with an idea.",
+    "scroll": "Explore our services",
+    "servicesHeading": [
+      "Where do you",
+      "need support?"
+    ],
+    "servicesIntro": [
+      "Construction is our core service.",
+      " We can also help with",
+      " design and documentation."
+    ],
+    "approachHeading": [
+      "How do we start",
+      "your project?"
+    ],
+    "contactEyebrow": "03 / Let’s talk",
+    "contactText": "Call or write to us. Tell us what you are planning and which stage your project has reached, so we can work out what you need for the next step."
+  },
+  "services": [
+    {
+      "slug": "construction",
+      "title": "Construction",
+      "heading": "Construction",
+      "seoTitle": "Construction Planning and Delivery",
+      "description": "Learn how construction scope and stages are defined, how the works follow the agreed design, and what to prepare for an initial discussion.",
+      "short": "Scope definition, stage planning and construction in accordance with the agreed design.",
+      "intro": "We start construction planning by defining the scope and stages. We agree on the sequence and carry out the works in accordance with the agreed design.",
+      "sectionTitle": "How is the sequence of works planned?",
+      "text": "We define the scope using the design, site conditions and any work already completed. We clarify what needs to be done and which activities must come first, then plan the stages and resources. Delivery follows the agreed plans, structural drawings and construction details. If the scope or design changes, we review those changes before planning the next steps.",
+      "steps": [
+        "Review the design and scope of works",
+        "Plan the stages and sequence",
+        "Carry out the works to the agreed design"
+      ],
+      "related": {
+        "before": "If the load-bearing system has not yet been designed, explore ",
+        "label": "structural design",
+        "href": "/structural-design",
+        "after": " — the drawings define details needed to plan the works."
+      },
+      "detailTitle": "What should you prepare for the first discussion?",
+      "detail": "Useful information includes existing plans and drawings, the location and condition of the site, the desired floor area and a list of proposed works. Share your preferred timing so we can clarify the brief. If you do not yet have a design, tell us what you would like to build.",
+      "cta": "Discuss your project",
+      "image": "/images/structure.jpg",
+      "imageAlt": "Glass façades of tall buildings viewed from below — illustrative photo"
+    },
+    {
+      "slug": "structural-design",
+      "title": "Structural Design",
+      "heading": "Structural Design",
+      "seoTitle": "Structural Design and Construction Drawings",
+      "description": "Understand the purpose of a load-bearing system, what structural drawings contain and which information helps us discuss your structural design.",
+      "short": "Planning the load-bearing system and drawing its elements and connections.",
+      "intro": "Structural design defines the building’s load-bearing elements, which carry loads and transfer them to the foundations. Structural drawings show their arrangement, dimensions and the details needed for construction.",
+      "sectionTitle": "What do the load-bearing system and drawings define?",
+      "text": "The load-bearing system carries the building’s loads and transfers them to the ground through the foundations. Depending on the design, it may include foundations, columns, beams, load-bearing walls and floor slabs. GeoArt Construction develops the system in coordination with the architectural design and site conditions. Structural drawings set out element positions, dimensions, connections and construction details. The drawing package depends on the selected structural solution.",
+      "steps": [
+        "Plan the load-bearing system",
+        "Develop structural elements and connections",
+        "Prepare drawings for construction"
+      ],
+      "related": {
+        "before": "The positions of structural elements are linked to the spatial layout. If that layout is still being developed, explore ",
+        "label": "architectural design",
+        "href": "/architecture",
+        "after": " to consider the spaces and structural system together."
+      },
+      "detailTitle": "What information does a structural design need?",
+      "detail": "For the first discussion, prepare the architectural plans, the building’s intended use and any available site or geotechnical information. For alterations, existing drawings and a description of the proposed intervention are useful. These materials help us identify what needs to be clarified.",
+      "cta": "Discuss your project",
+      "image": "/images/structure.jpg",
+      "imageAlt": "Tall glass-fronted buildings with sky between them — illustrative photo"
+    },
+    {
+      "slug": "architecture",
+      "title": "Architecture",
+      "heading": "Architecture",
+      "seoTitle": "Architectural Design and Spatial Planning",
+      "description": "Explore how your needs, the site and the building’s purpose shape the architectural concept, spatial layout and façades.",
+      "short": "Building concepts, spatial layouts and façades shaped by the intended use.",
+      "intro": "Architectural design begins with your requirements and the site conditions. We use these to develop the building concept, organise the spaces and design the façades.",
+      "sectionTitle": "How do your needs become a spatial layout?",
+      "text": "GeoArt Construction develops the architectural concept around your requirements, the building’s purpose and the site. Spatial planning establishes the arrangement and size of rooms, their connections and circulation routes. The intended use also informs the façades: openings, entrances and building volumes are considered alongside the interior. Plans, sections and elevations record these decisions so the building’s appearance supports everyday use.",
+      "steps": [
+        "Develop an architectural concept around your needs",
+        "Plan the spaces and their connections",
+        "Prepare plans, sections and elevations"
+      ],
+      "related": {
+        "before": "Spatial planning also needs to account for load-bearing elements. ",
+        "label": "Structural design",
+        "href": "/structural-design",
+        "after": " connects the architectural layout to the building’s structural system."
+      },
+      "detailTitle": "What kind of building and space do you need?",
+      "detail": "Tell us the intended use, desired floor area, rooms required and how they will be used. If you have site information, an existing plan or visual references, share them too — these will help us discuss the concept.",
+      "cta": "Discuss your project",
+      "image": "/images/architecture.jpg",
+      "imageAlt": "A contemporary house with large windows, trees and a green garden — illustrative photo"
+    },
+    {
+      "slug": "documentation",
+      "title": "Project Approval",
+      "heading": "Project Approval",
+      "seoTitle": "Construction Documentation and Project Approval Support",
+      "description": "Learn about preparing construction documentation, support with submission and addressing review comments. Required materials depend on the project.",
+      "short": "Identifying the required documents, preparing the package and supporting submission.",
+      "intro": "We prepare the construction documentation needed for project approval, help with submission and update the materials to address review comments. The required documents depend on the specific project.",
+      "sectionTitle": "How are the required documents identified?",
+      "text": "We begin by reviewing the existing materials, the project stage and the proposed works. We identify which documents are available and what needs to be prepared or completed. Requirements may vary by site, type of work and project. We prepare the relevant documentation and help with submission. When comments are received, we relate them to the relevant parts of the design and update the materials where needed.",
+      "steps": [
+        "Review available materials and identify required documents",
+        "Prepare project documentation and help with submission",
+        "Review comments and update the materials"
+      ],
+      "related": {
+        "before": "If the building plans and elevations have not yet been prepared, start with ",
+        "label": "an architectural design discussion",
+        "href": "/architecture",
+        "after": " — these materials also help establish the documentation package."
+      },
+      "detailTitle": "What should you consider before submission?",
+      "detail": "Prepare the existing design materials and any comments received if the project has already been submitted. The document list and next steps are considered for each case. Approval decisions are made by the relevant authority; the service does not guarantee approval or a predetermined timeframe.",
+      "cta": "Discuss your project",
+      "image": "/images/structure.jpg",
+      "imageAlt": "Façades and geometric lines of tall buildings — illustrative photo"
+    }
+  ],
+  "footer": {
+    "lines": [
+      "Thoughtful spaces.",
+      "Solid foundations."
+    ],
+    "tagline": "From idea to construction"
+  }
+}

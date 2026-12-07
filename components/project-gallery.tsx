@@ -1,15 +1,6 @@
-'use client';
-import { useState } from 'react';
-import { galleryProjects, projectCategories } from '@/lib/projects';
-import { ProjectCard } from '@/components/project-card';
-
-export function ProjectGallery() {
-  const [filter, setFilter] = useState('ყველა');
-  const visibleProjects = filter === 'ყველა' ? galleryProjects : galleryProjects.filter(project => project.categories.includes(filter));
-  return <section id="gallery" className="gallery section" aria-labelledby="gallery-heading"><div className="container">
-    <div className="section-heading"><div><div className="eyebrow">ჩვენი ნამუშევრები</div><h2 id="gallery-heading">პროექტების გალერეა</h2></div></div>
-    <div className="gallery-filters" role="group" aria-label="პროექტების კატეგორიები">{['ყველა', ...projectCategories].map(category => <button key={category} type="button" aria-pressed={filter === category} aria-controls="gallery-projects" onClick={() => setFilter(category)}>{category}</button>)}</div>
-    <div role="status" aria-live="polite" aria-atomic="true" className="gallery-feedback">{visibleProjects.length > 0 ? <p className="gallery-count">ნაჩვენებია {visibleProjects.length} პროექტი</p> : <p className="gallery-empty">{filter === 'ყველა' ? 'პროექტები ჯერ არ არის გამოქვეყნებული.' : 'ამ კატეგორიაში პროექტები ჯერ არ არის გამოქვეყნებული.'}</p>}</div>
-    <div id="gallery-projects" className="gallery-grid">{visibleProjects.map(project => <ProjectCard key={project.href} project={project}/>)}</div>
-  </div></section>;
-}
+ 'use client';
+import {useState} from 'react';
+import {getGalleryProjects} from '@/lib/projects';
+import {getDictionary,type Locale} from '@/lib/i18n';
+import {ProjectCard} from './project-card';
+export function ProjectGallery({locale='ka'}:{locale?:Locale}){const d=getDictionary(locale),projects=getGalleryProjects(locale);const [filter,setFilter]=useState('all');const visible=filter==='all'?projects:projects.filter(p=>p.service===filter);return <section id="gallery" className="gallery section" aria-labelledby="gallery-heading"><div className="container"><div className="section-heading"><div><div className="eyebrow">{d.ourWork}</div><h2 id="gallery-heading">{d.galleryTitle}</h2></div></div><div className="gallery-filters" role="group" aria-label={d.categories}>{[{slug:'all',title:d.all},...d.services].map(c=><button key={c.slug} aria-pressed={filter===c.slug} aria-controls="gallery-projects" onClick={()=>setFilter(c.slug)}>{c.title}</button>)}</div><div role="status" aria-live="polite" aria-atomic="true" className="gallery-feedback"><p className={visible.length?'gallery-count':'gallery-empty'}>{visible.length?d.projectCount.replace('{count}',String(visible.length)):filter==='all'?d.emptyProjects:d.emptyCategory}</p></div><div id="gallery-projects" className="gallery-grid">{visible.map(p=><ProjectCard key={p.href} project={p} locale={locale}/>)}</div></div></section>;}

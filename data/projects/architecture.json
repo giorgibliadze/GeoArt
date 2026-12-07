@@ -1,42 +1,90 @@
 [
   {
     "slug": "modern-country-house",
-    "title": "თანამედროვე აგარაკის კონცეფცია",
-    "shortDescription": "აგარაკის კონცეფციის საილუსტრაციო მაგალითში წარმოდგენილია ექსტერიერი და საცხოვრებელი სივრცეების ხედები. შერჩეული ფოტოები საერთო არქიტექტურულ განწყობას აჩვენებს და ერთ განხორციელებულ პროექტს არ წარმოადგენს.",
     "coverImage": {
-      "src": "/projects/architecture/modern-country-house/cover.webp",
-      "alt": "თანამედროვე სახლის ექსტერიერი ეზოს მხრიდან — საილუსტრაციო ვიზუალი"
+      "src": "/projects/architecture/modern-country-house/cover.webp"
     },
     "images": [
       {
-        "src": "/projects/architecture/modern-country-house/detail-1.webp",
-        "alt": "ნათელი მისაღები ოთახი რბილი ავეჯით — საილუსტრაციო ვიზუალი"
+        "src": "/projects/architecture/modern-country-house/detail-1.webp"
       },
       {
-        "src": "/projects/architecture/modern-country-house/detail-2.webp",
-        "alt": "სასადილო სივრცე შავი მაგიდით, სკამებითა და კიბით — საილუსტრაციო ფოტო"
+        "src": "/projects/architecture/modern-country-house/detail-2.webp"
       }
     ],
-    "isDemo": true
+    "isDemo": true,
+    "translations": {
+      "ka": {
+        "title": "თანამედროვე აგარაკის კონცეფცია",
+        "shortDescription": "აგარაკის კონცეფციის საილუსტრაციო მაგალითში წარმოდგენილია ექსტერიერი და საცხოვრებელი სივრცეების ხედები. შერჩეული ფოტოები საერთო არქიტექტურულ განწყობას აჩვენებს და ერთ განხორციელებულ პროექტს არ წარმოადგენს.",
+        "coverImageAlt": "თანამედროვე სახლის ექსტერიერი ეზოს მხრიდან — საილუსტრაციო ვიზუალი",
+        "imageAlts": [
+          "ნათელი მისაღები ოთახი რბილი ავეჯით — საილუსტრაციო ვიზუალი",
+          "სასადილო სივრცე შავი მაგიდით, სკამებითა და კიბით — საილუსტრაციო ფოტო"
+        ]
+      },
+      "en": {
+        "title": "Contemporary Country House Concept",
+        "shortDescription": "This illustrative country house concept presents an exterior and residential interior views. The selected photographs convey an architectural atmosphere rather than a single completed project.",
+        "coverImageAlt": "Contemporary house exterior viewed from the garden — illustrative image",
+        "imageAlts": [
+          "Bright living room with upholstered furniture — illustrative image",
+          "Dining area with a black table, chairs and a staircase — illustrative photo"
+        ]
+      },
+      "ru": {
+        "title": "Концепция современного загородного дома",
+        "shortDescription": "Иллюстративный пример концепции загородного дома включает экстерьер и виды жилых пространств. Подобранные фотографии передают архитектурное настроение и не изображают один реализованный проект.",
+        "coverImageAlt": "Экстерьер современного дома со стороны двора — иллюстративное изображение",
+        "imageAlts": [
+          "Светлая гостиная с мягкой мебелью — иллюстративное изображение",
+          "Обеденная зона с чёрным столом, стульями и лестницей — иллюстративное фото"
+        ]
+      }
+    }
   },
   {
     "slug": "city-house-layout",
-    "title": "ქალაქის საცხოვრებელი სახლის გეგმარება",
-    "shortDescription": "მაგალითი აერთიანებს საცხოვრებელი სახლის ექსტერიერსა და შიდა სივრცეების ვიზუალურ იდეებს. ის გეგმარების განხილვის საილუსტრაციო მასალაა და კომპანიის რეალურ ნამუშევრად არ არის წარმოდგენილი.",
     "coverImage": {
-      "src": "/projects/architecture/city-house-layout/cover.webp",
-      "alt": "თეთრი საცხოვრებელი სახლი ტერასითა და აუზით — საილუსტრაციო ფოტო"
+      "src": "/projects/architecture/city-house-layout/cover.webp"
     },
     "images": [
       {
-        "src": "/projects/architecture/city-house-layout/detail-1.webp",
-        "alt": "საძინებელი ოთახი საწოლითა და დიდი ფანჯრით — საილუსტრაციო ფოტო"
+        "src": "/projects/architecture/city-house-layout/detail-1.webp"
       },
       {
-        "src": "/projects/architecture/city-house-layout/detail-2.webp",
-        "alt": "საცხოვრებელი სახლის ოთახების განლაგებისა და ავეჯის პირობითი გეგმა — საილუსტრაციო ნახაზი"
+        "src": "/projects/architecture/city-house-layout/detail-2.webp"
       }
     ],
-    "isDemo": true
+    "isDemo": true,
+    "translations": {
+      "ka": {
+        "title": "ქალაქის საცხოვრებელი სახლის გეგმარება",
+        "shortDescription": "მაგალითი აერთიანებს საცხოვრებელი სახლის ექსტერიერსა და შიდა სივრცეების ვიზუალურ იდეებს. ის გეგმარების განხილვის საილუსტრაციო მასალაა და კომპანიის რეალურ ნამუშევრად არ არის წარმოდგენილი.",
+        "coverImageAlt": "თეთრი საცხოვრებელი სახლი ტერასითა და აუზით — საილუსტრაციო ფოტო",
+        "imageAlts": [
+          "საძინებელი ოთახი საწოლითა და დიდი ფანჯრით — საილუსტრაციო ფოტო",
+          "საცხოვრებელი სახლის ოთახების განლაგებისა და ავეჯის პირობითი გეგმა — საილუსტრაციო ნახაზი"
+        ]
+      },
+      "en": {
+        "title": "Urban Residential House Layout",
+        "shortDescription": "The example combines a house exterior with visual ideas for interior spaces. It is illustrative material for discussing layouts and is not presented as the company’s real work.",
+        "coverImageAlt": "White residential house with a terrace and swimming pool — illustrative photo",
+        "imageAlts": [
+          "Bedroom with a bed and a large window — illustrative photo",
+          "Schematic house plan showing rooms and furniture — illustrative drawing"
+        ]
+      },
+      "ru": {
+        "title": "Планировка городского жилого дома",
+        "shortDescription": "Пример объединяет экстерьер жилого дома и визуальные идеи для внутренних пространств. Это иллюстративный материал для обсуждения планировки, а не реальная работа компании.",
+        "coverImageAlt": "Белый жилой дом с террасой и бассейном — иллюстративное фото",
+        "imageAlts": [
+          "Спальня с кроватью и большим окном — иллюстративное фото",
+          "Условный план жилого дома с помещениями и мебелью — иллюстративный чертёж"
+        ]
+      }
+    }
   }
 ]

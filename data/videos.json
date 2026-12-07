@@ -1,20 +1,56 @@
 [
   {
-    "title": "მშენებლობა — სახლის აშენების ქრონოლოგია",
-    "description": "წყარო: Jerett Films Construction. მესამე მხარის ვიდეო აჩვენებს სახლის მშენებლობის ეტაპებს დროის შეკუმშვით და GeoArt Construction-ის ნამუშევარს არ წარმოადგენს.",
     "youtubeUrl": "https://www.youtube.com/watch?v=TEARy5Vk4vY",
-    "isDemo": true
+    "isDemo": true,
+    "translations": {
+      "ka": {
+        "title": "მშენებლობა — სახლის აშენების ქრონოლოგია",
+        "description": "წყარო: Jerett Films Construction. მესამე მხარის ვიდეო აჩვენებს სახლის მშენებლობის ეტაპებს დროის შეკუმშვით და GeoArt Construction-ის ნამუშევარს არ წარმოადგენს."
+      },
+      "en": {
+        "title": "Construction — A House Build in Time-Lapse",
+        "description": "Source: Jerett Films Construction. This third-party example shows the stages of a house build in time-lapse and is not work by GeoArt Construction."
+      },
+      "ru": {
+        "title": "Строительство — хронология возведения дома",
+        "description": "Источник: Jerett Films Construction. Стороннее видео показывает этапы строительства дома в ускоренной съёмке и не является работой GeoArt Construction."
+      }
+    }
   },
   {
-    "title": "კონსტრუქცია — რკინაბეტონის სვეტის მოწყობა",
-    "description": "წყარო: Engineeringly. მესამე მხარის მაგალითში ნაჩვენებია არმატურის მოწყობა, ყალიბი და ბეტონირება; ეს არ არის GeoArt Construction-ის შესრულებული სამუშაო.",
     "youtubeUrl": "https://www.youtube.com/watch?v=9_xB61lWw9I",
-    "isDemo": true
+    "isDemo": true,
+    "translations": {
+      "ka": {
+        "title": "კონსტრუქცია — რკინაბეტონის სვეტის მოწყობა",
+        "description": "წყარო: Engineeringly. მესამე მხარის მაგალითში ნაჩვენებია არმატურის მოწყობა, ყალიბი და ბეტონირება; ეს არ არის GeoArt Construction-ის შესრულებული სამუშაო."
+      },
+      "en": {
+        "title": "Structural Design — Building a Reinforced Concrete Column",
+        "description": "Source: Engineeringly. This third-party example shows reinforcement, formwork and concrete placement; it is not work carried out by GeoArt Construction."
+      },
+      "ru": {
+        "title": "Конструкции — устройство железобетонной колонны",
+        "description": "Источник: Engineeringly. Сторонний пример показывает армирование, опалубку и бетонирование; это не работа, выполненная GeoArt Construction."
+      }
+    }
   },
   {
-    "title": "არქიტექტურა — თანამედროვე საცხოვრებელი სახლის მიმოხილვა",
-    "description": "წყარო: The Local Project. მესამე მხარის ვიდეო აცნობს მაყურებელს თანამედროვე სახლის ექსტერიერსა და შიდა სივრცეებს და GeoArt Construction-ის პროექტს არ ასახავს.",
     "youtubeUrl": "https://www.youtube.com/watch?v=N_UHTgGFTX8",
-    "isDemo": true
+    "isDemo": true,
+    "translations": {
+      "ka": {
+        "title": "არქიტექტურა — თანამედროვე საცხოვრებელი სახლის მიმოხილვა",
+        "description": "წყარო: The Local Project. მესამე მხარის ვიდეო აცნობს მაყურებელს თანამედროვე სახლის ექსტერიერსა და შიდა სივრცეებს და GeoArt Construction-ის პროექტს არ ასახავს."
+      },
+      "en": {
+        "title": "Architecture — A Contemporary Home Tour",
+        "description": "Source: The Local Project. This third-party video explores a contemporary house exterior and interior spaces and does not feature a GeoArt Construction project."
+      },
+      "ru": {
+        "title": "Архитектура — обзор современного жилого дома",
+        "description": "Источник: The Local Project. Стороннее видео знакомит с экстерьером и внутренними пространствами современного дома и не представляет проект GeoArt Construction."
+      }
+    }
   }
 ]

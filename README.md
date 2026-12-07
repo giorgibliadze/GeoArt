@@ -1,6 +1,6 @@
 # GeoArt Construction
 
-Five main Georgian pages and data-driven project detail pages built with Next.js App Router, TypeScript and Tailwind CSS.
+Five main pages and data-driven project detail pages in Georgian, English and Russian built with Next.js App Router, TypeScript and Tailwind CSS.
 
 ## Run
 
@@ -13,7 +13,7 @@ npm run lint
 npm run test:e2e
 ```
 
-Set `SITE_URL` to the actual public website origin before deploying. Without configuration, metadata, robots and sitemap use `http://localhost:3000`. The email domain is not used as the website domain.
+The public origin is `https://www.geoartconstruction.ge`, configured in `lib/config.ts` for canonical URLs, hreflang, robots and sitemap.
 
 ## Brand and assets
 
@@ -39,22 +39,52 @@ The single source of project content is four JSON arrays:
 
 Each service currently contains two demo projects. All eight entries have `isDemo: true` and illustrative local visuals; none is presented as a GeoArt Construction commission. Add only supplied or verified materials as real projects. All service galleries and the homepage gallery/navigation remain visible when empty. The homepage shows all five filters, reports empty categories explicitly, and sits immediately after the services section. Existing stock architecture illustrations are never company project entries.
 
-Each project needs `slug`, Georgian `title`, `shortDescription`, `coverImage: { src, alt }`, and `images: [{ src, alt }]` (an empty additional-image array is allowed). Use `isDemo: true` for illustrative examples and `isDemo: false` for confirmed real projects. Use a stable lowercase Latin slug with digits/hyphens, unique within the service. Store photos in `public/projects/<service>/<slug>/` and reference them as `/projects/<service>/<slug>/<filename>`. Write alt text describing visible content. The loader validates required fields, local paths and unique slugs.
+Each project has shared `slug`, `isDemo`, `coverImage: { src }`, `images: [{ src }]` and `translations: { ka, en, ru }`. Each translation contains `title`, `shortDescription`, `coverImageAlt`, and `imageAlts` in the same order as `images`. Empty arrays are supported. Use `isDemo: true` for illustrative examples and `isDemo: false` for confirmed real projects. Use a stable lowercase Latin slug with digits/hyphens, unique within the service. Store photos in `public/projects/<service>/<slug>/` and reference them as `/projects/<service>/<slug>/<filename>`. Write alt text describing visible content. The loader validates required fields, local paths and unique slugs.
 
-Service cards and the homepage category filters read these same arrays. Cards link to `/projects/<service>/<slug>`. The shared route at `app/projects/[service]/[slug]/page.tsx` generates static params and metadata, returns 404 for unknown entries, and includes a service return link. Published project URLs are included in the sitemap. Project photos support enlargement, previous/next controls, arrow keys, Escape, focus containment and return to the opening photo.
+Service cards and the homepage category filters read these same arrays. Cards link to `/projects/<service>/<slug>`. The shared route at `app/(ka)/projects/[service]/[slug]/page.tsx` and `app/[locale]/projects/[service]/[slug]/page.tsx` generates static params and metadata, returns 404 for unknown entries, and includes a service return link. Published project URLs are included in the sitemap. Project photos support enlargement, previous/next controls, arrow keys, Escape, focus containment and return to the opening photo.
 
 Run `python3 scripts/check-gallery-fixture.py` to verify populated galleries and project pages using temporary clearly labelled stock fixtures. The script backs up/restores all JSON data, removes only its own fixture directories, and rebuilds production without fixtures, including on test failure. Then `npm run test:e2e` verifies the real empty/populated state and always-visible sections. Never deploy while fixture validation is running.
 
 ## Replace a demo with a real project
 
-Edit the matching record in `data/projects/<service>.json`: keep its stable `slug`, update `title`, `shortDescription`, `coverImage`, and `images` with confirmed project materials, and set `isDemo` to `false`. Store replacement images under `public/projects/<service>/<slug>/` and update their descriptive alt text. No component edits are needed: the demo badges disappear, `noindex` is removed, and the project is included in the sitemap after the next build.
+Edit the matching record in `data/projects/<service>.json`: keep its stable `slug`, update all three `translations`, `coverImage`, and `images` with confirmed project materials, and set `isDemo` to `false`. Store replacement images under `public/projects/<service>/<slug>/` and update their descriptive alt text. No component edits are needed: the demo badges disappear, `noindex` is removed, and the project is included in the sitemap after the next build.
 
 Demo photographs are local WebP copies, and structural diagrams include editable SVG sources, while documentation sheets include full-resolution PNG masters generated by `scripts/render-documentation-drawings.py`. Photo source URLs and illustration provenance are recorded in `public/projects/DEMO-SOURCES.md`.
 
 ## Videos
 
-Add video records to `data/videos.json` with `title`, optional `description`, and `youtubeUrl`. Supported URLs: `youtube.com/watch?v=…`, `youtu.be/…`, and `youtube.com/shorts/…`. Invalid records are skipped. The homepage section and navigation remain visible with an empty array. Covers load before playback; the `youtube-nocookie.com` iframe is created only when the play button is activated. Each card retains an external YouTube fallback link.
+Add video records to `data/videos.json` with shared `youtubeUrl`, `isDemo`, and `translations: { ka, en, ru }`, each containing `title` and optional `description`. Supported URLs: `youtube.com/watch?v=…`, `youtu.be/…`, and `youtube.com/shorts/…`. Invalid records are skipped. The homepage section and navigation remain visible with an empty array. Covers load before playback; the `youtube-nocookie.com` iframe is created only when the play button is activated. Each card retains an external YouTube fallback link.
 
 Run `python3 scripts/check-video-fixture.py` for temporary URL-format/player UI tests. It restores the original JSON and rebuilds production afterward.
 
 Three third-party demonstration videos are currently retained in `data/videos.json` with `isDemo: true`; each description attributes its source and distinguishes it from GeoArt Construction work. Set `isDemo: false` when updating the title, description and URL to a real company video; the illustration label disappears automatically. `node scripts/check-demo-videos.mjs` checks the actual covers and live playback of every current record without mocks.
+
+## Localization
+
+- UI, home and service copy: `lib/dictionaries/ka.json`, `en.json`, `ru.json`.
+- Project translations: the existing four arrays in `data/projects/`.
+- Video translations: `data/videos.json`.
+- KA URLs remain unchanged; EN/RU use `/en` and `/ru`. Root layouts render the correct HTML language. Project slugs and media are shared.
+- The header language links preserve the route, query parameters and hash. Internal links stay in the selected language.
+- All pages have localized metadata and canonical/KA/EN/RU/x-default alternates. Only indexable pages enter the sitemap; demo projects stay noindex in all languages.
+
+Video example (project translations follow the same three-language structure, with image alt fields):
+```json
+{
+  "youtubeUrl": "https://www.youtube.com/watch?v=TEARy5Vk4vY",
+  "isDemo": true,
+  "translations": {
+    "ka": {"title": "საილუსტრაციო ვიდეო", "description": "მესამე მხარის მაგალითი."},
+    "en": {"title": "Illustrative video", "description": "A third-party example."},
+    "ru": {"title": "Иллюстративное видео", "description": "Пример стороннего автора."}
+  }
+}
+```
+
+When replacing a demo, update all language text and shared media, then set `isDemo: false`. No component edits are required. For projects, this also removes noindex and adds all three URLs to the sitemap after rebuilding.
+
+## Check localized routes in development and production
+
+`npm run test:routes:dev` checks the actual development server on port 3101 (or starts it), including direct HTTP responses, refresh and menu switching for the KA/EN/RU home, construction and project pages. It also checks unknown-language/project 404s. `npm run test:routes:production` performs the same checks against the production server after `npm run build`.
+
+The prefixed locale segment is explicitly limited to `en` and `ru` in `app/[locale]/layout.tsx`; Georgian stays in the unprefixed route group. If a long-running dev process still reports 404 after route folders have been moved or restored, restart it with `npm run dev -- --port 3101` and run the development route checks. A successful production build alone does not verify an already-running development process's route table.

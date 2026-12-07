@@ -1,5 +1,6 @@
 import { test, expect } from '@playwright/test';
-import projects from '../data/projects/documentation.json';
+import {getServiceProjects} from '../lib/projects';
+const projects=getServiceProjects('documentation');
 
 for (const project of projects) test(`${project.slug}: coordinated full-sheet images and mobile enlargement`, async ({ page, request }) => {
   await page.goto('/documentation');

@@ -1,42 +1,90 @@
 [
   {
     "slug": "two-storey-house",
-    "title": "ორსართულიანი საცხოვრებელი სახლი",
-    "shortDescription": "მაგალითი აჩვენებს ორსართულიანი სახლის ექსტერიერსა და საცხოვრებელ სივრცეებს. ფოტოები მშენებლობის სერვისის საილუსტრაციოდ არის შერჩეული და GeoArt Construction-ის ნამუშევარს არ წარმოადგენს.",
     "coverImage": {
-      "src": "/projects/construction/two-storey-house/cover.webp",
-      "alt": "ორსართულიანი სახლი დიდი ფანჯრებითა და მწვანე ეზოთი — საილუსტრაციო ვიზუალი"
+      "src": "/projects/construction/two-storey-house/cover.webp"
     },
     "images": [
       {
-        "src": "/projects/construction/two-storey-house/detail-1.webp",
-        "alt": "საცხოვრებელი სახლის ნათელი ინტერიერი — საილუსტრაციო ვიზუალი"
+        "src": "/projects/construction/two-storey-house/detail-1.webp"
       },
       {
-        "src": "/projects/construction/two-storey-house/detail-2.webp",
-        "alt": "თანამედროვე საცხოვრებელი სივრცის ინტერიერი — საილუსტრაციო ვიზუალი"
+        "src": "/projects/construction/two-storey-house/detail-2.webp"
       }
     ],
-    "isDemo": true
+    "isDemo": true,
+    "translations": {
+      "ka": {
+        "title": "ორსართულიანი საცხოვრებელი სახლი",
+        "shortDescription": "მაგალითი აჩვენებს ორსართულიანი სახლის ექსტერიერსა და საცხოვრებელ სივრცეებს. ფოტოები მშენებლობის სერვისის საილუსტრაციოდ არის შერჩეული და GeoArt Construction-ის ნამუშევარს არ წარმოადგენს.",
+        "coverImageAlt": "ორსართულიანი სახლი დიდი ფანჯრებითა და მწვანე ეზოთი — საილუსტრაციო ვიზუალი",
+        "imageAlts": [
+          "საცხოვრებელი სახლის ნათელი ინტერიერი — საილუსტრაციო ვიზუალი",
+          "თანამედროვე საცხოვრებელი სივრცის ინტერიერი — საილუსტრაციო ვიზუალი"
+        ]
+      },
+      "en": {
+        "title": "Two-Storey Residential House",
+        "shortDescription": "This example shows a two-storey house exterior and residential interiors. The images illustrate the construction service and do not depict work by GeoArt Construction.",
+        "coverImageAlt": "Two-storey house with large windows and a green garden — illustrative image",
+        "imageAlts": [
+          "Bright residential interior — illustrative image",
+          "Contemporary living space — illustrative image"
+        ]
+      },
+      "ru": {
+        "title": "Двухэтажный жилой дом",
+        "shortDescription": "Пример показывает экстерьер двухэтажного дома и жилые интерьеры. Изображения иллюстрируют услугу строительства и не являются работами GeoArt Construction.",
+        "coverImageAlt": "Двухэтажный дом с большими окнами и зелёным двором — иллюстративное изображение",
+        "imageAlts": [
+          "Светлый жилой интерьер — иллюстративное изображение",
+          "Современное жилое пространство — иллюстративное изображение"
+        ]
+      }
+    }
   },
   {
     "slug": "small-commercial-building",
-    "title": "მცირე კომერციული შენობა",
-    "shortDescription": "საილუსტრაციო მაგალითი აერთიანებს მცირე კომერციული შენობისთვის შერჩეული სამუშაო და შეხვედრის სივრცეების ხედებს. ფოტოები სივრცის ორგანიზების განხილვისთვის გამოიყენება და GeoArt Construction-ის ნამუშევარს არ წარმოადგენს.",
     "coverImage": {
-      "src": "/projects/construction/small-commercial-building/cover.webp",
-      "alt": "კომერციული სივრცის დერეფანი მინის ტიხრებითა და მოსასვენებელი ზონით — საილუსტრაციო ფოტო"
+      "src": "/projects/construction/small-commercial-building/cover.webp"
     },
     "images": [
       {
-        "src": "/projects/construction/small-commercial-building/detail-1.webp",
-        "alt": "ოფისის დერეფანი მინის ოთახებითა და რბილი ავეჯით — საილუსტრაციო ფოტო"
+        "src": "/projects/construction/small-commercial-building/detail-1.webp"
       },
       {
-        "src": "/projects/construction/small-commercial-building/detail-2.webp",
-        "alt": "შეხვედრის ოთახი მაგიდით, სკამებითა და დიდი ფანჯრებით — საილუსტრაციო ფოტო"
+        "src": "/projects/construction/small-commercial-building/detail-2.webp"
       }
     ],
-    "isDemo": true
+    "isDemo": true,
+    "translations": {
+      "ka": {
+        "title": "მცირე კომერციული შენობა",
+        "shortDescription": "საილუსტრაციო მაგალითი აერთიანებს მცირე კომერციული შენობისთვის შერჩეული სამუშაო და შეხვედრის სივრცეების ხედებს. ფოტოები სივრცის ორგანიზების განხილვისთვის გამოიყენება და GeoArt Construction-ის ნამუშევარს არ წარმოადგენს.",
+        "coverImageAlt": "კომერციული სივრცის დერეფანი მინის ტიხრებითა და მოსასვენებელი ზონით — საილუსტრაციო ფოტო",
+        "imageAlts": [
+          "ოფისის დერეფანი მინის ოთახებითა და რბილი ავეჯით — საილუსტრაციო ფოტო",
+          "შეხვედრის ოთახი მაგიდით, სკამებითა და დიდი ფანჯრებით — საილუსტრაციო ფოტო"
+        ]
+      },
+      "en": {
+        "title": "Small Commercial Building",
+        "shortDescription": "This illustrative example brings together workspaces and meeting areas selected for a small commercial building. The photographs support a discussion of spatial organisation and are not GeoArt Construction work.",
+        "coverImageAlt": "Commercial corridor with glass partitions and a lounge area — illustrative photo",
+        "imageAlts": [
+          "Office corridor with glass rooms and soft seating — illustrative photo",
+          "Meeting room with a table, chairs and large windows — illustrative photo"
+        ]
+      },
+      "ru": {
+        "title": "Небольшое коммерческое здание",
+        "shortDescription": "Иллюстративный пример объединяет рабочие зоны и помещения для встреч, подобранные для небольшого коммерческого здания. Фотографии используются для обсуждения организации пространства и не являются работами GeoArt Construction.",
+        "coverImageAlt": "Коридор коммерческого помещения со стеклянными перегородками и зоной отдыха — иллюстративное фото",
+        "imageAlts": [
+          "Офисный коридор со стеклянными помещениями и мягкой мебелью — иллюстративное фото",
+          "Переговорная с большим столом, стульями и окнами — иллюстративное фото"
+        ]
+      }
+    }
   }
 ]

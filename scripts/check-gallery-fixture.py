@@ -39,6 +39,12 @@ try:
             second.mkdir()
             created.append(second)
             shutil.copyfile(root / 'public/images/architecture.jpg', second / 'cover.jpg')
+        for item in data:
+            if 'translations' not in item:
+                text = {'title': item.pop('title'), 'shortDescription': item.pop('shortDescription'),
+                        'coverImageAlt': item['coverImage'].pop('alt'),
+                        'imageAlts': [image.pop('alt') for image in item['images']]}
+                item['translations'] = {locale: text.copy() for locale in ['ka', 'en', 'ru']}
         path.write_text(json.dumps(data, ensure_ascii=False, indent=2) + '\n')
     subprocess.run(['npm', 'run', 'build'], cwd=root, check=True)
     subprocess.run(['npx', 'playwright', 'test'], cwd=root, check=True)
