@@ -1,0 +1,42 @@
+[
+  {
+    "slug": "concrete-frame",
+    "title": "რკინაბეტონის კარკასის პროექტი",
+    "shortDescription": "ფოტო და ორი საილუსტრაციო სქემა აჩვენებს კარკასის, სვეტებისა და გადახურვების ურთიერთკავშირს. ნახაზები დემონსტრაციისთვისაა შექმნილი და სამუშაო კონსტრუქციულ პროექტს არ წარმოადგენს.",
+    "coverImage": {
+      "src": "/projects/structural-design/concrete-frame/cover.webp",
+      "alt": "დაუსრულებელი ბეტონის კარკასი სვეტებითა და სართულშუა ფილებით — საილუსტრაციო ვიზუალი"
+    },
+    "images": [
+      {
+        "src": "/projects/structural-design/concrete-frame/detail-1.webp",
+        "alt": "სვეტებისა და გადახურვების სივრცითი საილუსტრაციო სქემა — საილუსტრაციო ვიზუალი"
+      },
+      {
+        "src": "/projects/structural-design/concrete-frame/detail-2.webp",
+        "alt": "ბეტონის ელემენტის კვეთისა და არმატურის განლაგების საილუსტრაციო ნახაზი — საილუსტრაციო ვიზუალი"
+      }
+    ],
+    "isDemo": true
+  },
+  {
+    "slug": "steel-structure",
+    "title": "ლითონის მზიდი კონსტრუქცია",
+    "shortDescription": "მაგალითი აჩვენებს ლითონის კარკასს და ელემენტების შეერთების საილუსტრაციო სქემას. ფოტოები და ნახაზი მხოლოდ თემის გასაცნობად გამოიყენება და GeoArt Construction-ის შესრულებულ პროექტს არ ასახავს.",
+    "coverImage": {
+      "src": "/projects/structural-design/steel-structure/cover.webp",
+      "alt": "ლითონის კარკასი გადაკვეთილი სვეტებითა და კოჭებით — საილუსტრაციო ვიზუალი"
+    },
+    "images": [
+      {
+        "src": "/projects/structural-design/steel-structure/detail-1.webp",
+        "alt": "ლითონის ელემენტების ბადე ღრუბლიანი ცის ფონზე — საილუსტრაციო ვიზუალი"
+      },
+      {
+        "src": "/projects/structural-design/steel-structure/detail-2.webp",
+        "alt": "ლითონის კოჭისა და სვეტის ჭანჭიკიანი შეერთების საილუსტრაციო სქემა — საილუსტრაციო ვიზუალი"
+      }
+    ],
+    "isDemo": true
+  }
+]

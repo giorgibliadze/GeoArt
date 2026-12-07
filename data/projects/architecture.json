@@ -1,0 +1,42 @@
+[
+  {
+    "slug": "modern-country-house",
+    "title": "თანამედროვე აგარაკის კონცეფცია",
+    "shortDescription": "აგარაკის კონცეფციის საილუსტრაციო მაგალითში წარმოდგენილია ექსტერიერი და საცხოვრებელი სივრცეების ხედები. შერჩეული ფოტოები საერთო არქიტექტურულ განწყობას აჩვენებს და ერთ განხორციელებულ პროექტს არ წარმოადგენს.",
+    "coverImage": {
+      "src": "/projects/architecture/modern-country-house/cover.webp",
+      "alt": "თანამედროვე სახლის ექსტერიერი ეზოს მხრიდან — საილუსტრაციო ვიზუალი"
+    },
+    "images": [
+      {
+        "src": "/projects/architecture/modern-country-house/detail-1.webp",
+        "alt": "ნათელი მისაღები ოთახი რბილი ავეჯით — საილუსტრაციო ვიზუალი"
+      },
+      {
+        "src": "/projects/architecture/modern-country-house/detail-2.webp",
+        "alt": "სასადილო სივრცე შავი მაგიდით, სკამებითა და კიბით — საილუსტრაციო ფოტო"
+      }
+    ],
+    "isDemo": true
+  },
+  {
+    "slug": "city-house-layout",
+    "title": "ქალაქის საცხოვრებელი სახლის გეგმარება",
+    "shortDescription": "მაგალითი აერთიანებს საცხოვრებელი სახლის ექსტერიერსა და შიდა სივრცეების ვიზუალურ იდეებს. ის გეგმარების განხილვის საილუსტრაციო მასალაა და კომპანიის რეალურ ნამუშევრად არ არის წარმოდგენილი.",
+    "coverImage": {
+      "src": "/projects/architecture/city-house-layout/cover.webp",
+      "alt": "თეთრი საცხოვრებელი სახლი ტერასითა და აუზით — საილუსტრაციო ფოტო"
+    },
+    "images": [
+      {
+        "src": "/projects/architecture/city-house-layout/detail-1.webp",
+        "alt": "საძინებელი ოთახი საწოლითა და დიდი ფანჯრით — საილუსტრაციო ფოტო"
+      },
+      {
+        "src": "/projects/architecture/city-house-layout/detail-2.webp",
+        "alt": "საცხოვრებელი სახლის ოთახების განლაგებისა და ავეჯის პირობითი გეგმა — საილუსტრაციო ნახაზი"
+      }
+    ],
+    "isDemo": true
+  }
+]

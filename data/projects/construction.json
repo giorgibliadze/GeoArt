@@ -1,0 +1,42 @@
+[
+  {
+    "slug": "two-storey-house",
+    "title": "ორსართულიანი საცხოვრებელი სახლი",
+    "shortDescription": "მაგალითი აჩვენებს ორსართულიანი სახლის ექსტერიერსა და საცხოვრებელ სივრცეებს. ფოტოები მშენებლობის სერვისის საილუსტრაციოდ არის შერჩეული და GeoArt Construction-ის ნამუშევარს არ წარმოადგენს.",
+    "coverImage": {
+      "src": "/projects/construction/two-storey-house/cover.webp",
+      "alt": "ორსართულიანი სახლი დიდი ფანჯრებითა და მწვანე ეზოთი — საილუსტრაციო ვიზუალი"
+    },
+    "images": [
+      {
+        "src": "/projects/construction/two-storey-house/detail-1.webp",
+        "alt": "საცხოვრებელი სახლის ნათელი ინტერიერი — საილუსტრაციო ვიზუალი"
+      },
+      {
+        "src": "/projects/construction/two-storey-house/detail-2.webp",
+        "alt": "თანამედროვე საცხოვრებელი სივრცის ინტერიერი — საილუსტრაციო ვიზუალი"
+      }
+    ],
+    "isDemo": true
+  },
+  {
+    "slug": "small-commercial-building",
+    "title": "მცირე კომერციული შენობა",
+    "shortDescription": "საილუსტრაციო მაგალითი აერთიანებს მცირე კომერციული შენობისთვის შერჩეული სამუშაო და შეხვედრის სივრცეების ხედებს. ფოტოები სივრცის ორგანიზების განხილვისთვის გამოიყენება და GeoArt Construction-ის ნამუშევარს არ წარმოადგენს.",
+    "coverImage": {
+      "src": "/projects/construction/small-commercial-building/cover.webp",
+      "alt": "კომერციული სივრცის დერეფანი მინის ტიხრებითა და მოსასვენებელი ზონით — საილუსტრაციო ფოტო"
+    },
+    "images": [
+      {
+        "src": "/projects/construction/small-commercial-building/detail-1.webp",
+        "alt": "ოფისის დერეფანი მინის ოთახებითა და რბილი ავეჯით — საილუსტრაციო ფოტო"
+      },
+      {
+        "src": "/projects/construction/small-commercial-building/detail-2.webp",
+        "alt": "შეხვედრის ოთახი მაგიდით, სკამებითა და დიდი ფანჯრებით — საილუსტრაციო ფოტო"
+      }
+    ],
+    "isDemo": true
+  }
+]
